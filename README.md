@@ -1,5 +1,29 @@
 # 💫 About Me:
-I'm currently working on<br><br>Advanced Machine Learning, Generative AI and Agentic AI projects, including multi-agent systems, MCP integrations, RAG pipelines and applied AI research.<br><br>I'm looking to collaborate on<br><br>Open-source projects involving Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG systems and AI-powered applications.<br><br>I'm looking for help with<br><br>Building scalable AI/ML applications, MLOps, cloud deployment, production-grade LLM applications and distributed AI systems.<br><br>I'm currently learning<br><br>Advanced LLM architectures, LangGraph, Model Context Protocol (MCP), multi-agent orchestration, MLOps, AWS, Docker and Kubernetes.<br><br>Ask me about<br><br>Python, SQL, Statistics, Machine Learning, Deep Learning, Data Science, RAG, LangChain, LangGraph and MCP.<br><br>Academic Background<br>- 🎓 M.Sc. Data Science student at National Institute of Technology Arunachal Pradesh.<br>- 🎓 B.Sc. (Hons.) Statistics graduate from St. Xavier's College (Autonomous), Kolkata.<br>- 🔬 Interested in applying statistical foundations and machine learning research to solve real-world problems.
+
+
+🔭 **I'm currently working on**
+
+Advanced Machine Learning, Generative AI, and Agentic AI projects, focusing on multi-agent architectures, MCP integrations, RAG pipelines, and applied AI research.
+
+🤝 **I'm looking to collaborate on**
+
+Open-source projects involving Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG systems, and intelligent AI-powered applications.
+
+🆘 **I'm looking for help with**
+
+Building scalable AI/ML solutions, MLOps workflows, cloud deployment, production-ready LLM applications, and distributed AI systems.
+
+🌱 **I'm currently learning**
+
+Advanced LLM architectures, LangGraph, Model Context Protocol (MCP), multi-agent orchestration, MLOps, AWS, Docker, and Kubernetes.
+
+💬 **Ask me about**
+
+Python, SQL, Statistics, Machine Learning, Deep Learning, Data Science, Retrieval-Augmented Generation (RAG), LangChain, LangGraph, and MCP.
+
+⚡ **My interests**
+
+Exploring the intersection of Statistical Learning, Artificial Intelligence, and Generative AI to build practical, impactful solutions.<br><br>Academic Background<br>- 🎓 M.Sc. Data Science student at National Institute of Technology Arunachal Pradesh.<br>- 🎓 B.Sc. (Hons.) Statistics graduate from St. Xavier's College (Autonomous), Kolkata.<br>- 🔬 Interested in applying statistical foundations and machine learning research to solve real-world problems.
 
 
 ## 🌐 Socials:
